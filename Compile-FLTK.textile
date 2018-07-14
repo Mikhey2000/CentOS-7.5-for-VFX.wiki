@@ -13,7 +13,7 @@ Check:  mesa-dri-drivers
         mesa-libxatracker 
         mesa-vdpau-drivers   
 
-Download: http://www.fltk.org/software.php?VERSION=1.3.4
+Download: http://www.fltk.org/software.php?VERSION=1.3.4.4
 ./configure
 make
 sudo make install
