@@ -1,4 +1,5 @@
-Check:  mesa-dri-drivers    
+Check: 
+        mesa-dri-drivers    
         mesa-filesystem 
         mesa-libEGL  
         mesa-libGL
