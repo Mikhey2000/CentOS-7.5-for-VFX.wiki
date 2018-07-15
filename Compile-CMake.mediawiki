@@ -1,0 +1,10 @@
+Download https://cmake.org/download/
+
+./bootstrap
+gmake
+sudo make install
+cmake --version
+
+
+Install dir: /usr/local/bin/cmake
+
